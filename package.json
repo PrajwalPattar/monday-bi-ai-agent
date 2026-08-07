@@ -9,7 +9,14 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@google/genai": "^2.16.0",
+    "axios": "^1.19.0",
+    "dayjs": "^1.11.21",
+    "graphql-request": "^7.4.0",
+    "groq-sdk": "^1.5.0",
+    "lodash": "^4.18.1",
     "next": "16.3.0",
+    "openai": "^7.4.0",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
